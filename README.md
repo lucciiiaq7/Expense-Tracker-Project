@@ -2,9 +2,8 @@
 # Global expenses list should be imported or shared
 expenses = []
 
-# ===============================
 # CALCULATE TOTAL
-# ===============================
+
 def calculate_total():
     """Calculates total expenses."""
     if not expenses:
